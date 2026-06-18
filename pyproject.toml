@@ -1,0 +1,8 @@
+[project]
+name = "lol-decay-tracker"
+version = "0.1.0"
+description = "Track LoL ranked decay countdown for Diamond+/Master/GM/Challenger"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31",
+]

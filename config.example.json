@@ -1,0 +1,11 @@
+{
+  "game_name": "Afreeca Matto",
+  "tag_line": "TUYU",
+  "region": "americas",
+  "platform": "na1",
+  "queue": "both",
+  "initial_banked_days": {
+    "solo": 14,
+    "flex": 8
+  }
+}
